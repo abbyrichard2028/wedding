@@ -77,7 +77,7 @@ function gate(payload) {
 </head>
 <body>
 <main class="card">
-  <p class="eyebrow">June 2028 &middot; Picton</p>
+  <p class="eyebrow">July 2, 2028 &middot; Picton</p>
   <h1>Abby <em>&amp;</em> Richard</h1>
   <div class="rule"></div>
   <form id="f">
