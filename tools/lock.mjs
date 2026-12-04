@@ -57,22 +57,22 @@ function gate(payload) {
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
 <style>
   html,body{margin:0;height:100%}
-  body{background:#682C40;color:#F6EFE5;font-family:'Jost',system-ui,sans-serif;font-weight:300;
+  body{background:#1C2430;color:#FBFAF7;font-family:'Jost',system-ui,sans-serif;font-weight:300;
        display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;text-align:center}
   .card{width:100%;max-width:420px}
-  .eyebrow{margin:0 0 24px;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#E98ACB;font-weight:400}
+  .eyebrow{margin:0 0 24px;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#D9C59E;font-weight:400}
   h1{margin:0;font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(44px,12vw,72px);line-height:1}
-  h1 em{color:#E98ACB}
-  .rule{width:64px;height:1px;background:#E98ACB;margin:32px auto}
+  h1 em{color:#D9C59E}
+  .rule{width:64px;height:1px;background:#D9C59E;margin:32px auto}
   form{display:flex;flex-direction:column;gap:12px;margin-top:8px}
-  label{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#EFE4D6}
-  input{font:inherit;font-size:17px;padding:14px 16px;border:1px solid #E98ACB;background:transparent;color:#F6EFE5;text-align:center}
-  input:focus{outline:2px solid #E98ACB;outline-offset:2px}
-  button{font:inherit;min-height:52px;background:#E98ACB;color:#4A1D2E;border:0;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer}
+  label{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#C9CFD8}
+  input{font:inherit;font-size:17px;padding:14px 16px;border:1px solid #D9C59E;background:transparent;color:#FBFAF7;text-align:center}
+  input:focus{outline:2px solid #D9C59E;outline-offset:2px}
+  button{font:inherit;min-height:52px;background:#D9C59E;color:#1C2430;border:0;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;cursor:pointer}
   button[disabled]{opacity:.7;cursor:wait}
-  .err{min-height:24px;margin:4px 0 0;color:#F7C6E6;font-size:15px}
-  .remember{display:flex;gap:8px;align-items:center;justify-content:center;font-size:14px;color:#EFE4D6;letter-spacing:0;text-transform:none}
-  .remember input{width:18px;height:18px;padding:0;accent-color:#E98ACB}
+  .err{min-height:24px;margin:4px 0 0;color:#F2B8A2;font-size:15px}
+  .remember{display:flex;gap:8px;align-items:center;justify-content:center;font-size:14px;color:#C9CFD8;letter-spacing:0;text-transform:none}
+  .remember input{width:18px;height:18px;padding:0;accent-color:#D9C59E}
 </style>
 </head>
 <body>
